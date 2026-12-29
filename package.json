@@ -76,7 +76,7 @@
   "overrides": {
     "glob": "14.0.7",
     "minimatch": "11.0.10",
-    "tar": "^8.0.5"
+    "tar": "^8.2.3"
   },
   "repository": {
     "type": "git",
