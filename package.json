@@ -67,7 +67,7 @@
     "patch-package": "8.0.1",
     "regenerator-runtime": "^0.14.1",
     "shelljs": "^0.10.0",
-    "typescript": "~6.0.3",
+    "typescript": "~7.1.2",
     "typescript-eslint": "^8.70.1",
     "webpack": "^5.111.1",
     "webpack-bundle-analyzer": "^5.4.0",
